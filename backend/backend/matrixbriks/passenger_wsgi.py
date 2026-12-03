@@ -1,0 +1,1 @@
+from matrixbriks.wsgi import application

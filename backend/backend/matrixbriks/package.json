@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "currency-codes": "^2.2.0",
+    "file-saver": "^2.0.5",
+    "jspdf": "^4.2.1",
+    "xlsx": "^0.18.5"
+  }
+}

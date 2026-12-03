@@ -1,0 +1,23 @@
+@import "tailwindcss";
+body {
+    font-family: "Poppins", sans-serif; 
+}
+
+.anton {
+    font-family: "Anton", sans-serif; 
+}
+
+.nunito {
+    font-family: "Nunito", sans-serif; 
+}
+
+
+ 
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
